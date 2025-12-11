@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jose Armando Mancilla Romero | Actuarial Scientist</title>
+    <meta name="description" content="CV Interactivo de Jose Armando Mancilla Romero - Actuario especializado en análisis de riesgo crediticio y desarrollo de modelos analíticos automatizados.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="#inicio" class="header__logo">
+                <span class="logo__icon">JA</span>
+                <span class="logo__text">Jose Armando</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav__link">Sobre Mí</a></li>
+                    <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+                    <li><a href="#experiencia" class="nav__link">Experiencia</a></li>
+                    <li><a href="#certificaciones" class="nav__link">Educación</a></li>
+                    <li><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+                    <span class="theme-toggle__icon theme-toggle__icon--light">☀️</span>
+                    <span class="theme-toggle__icon theme-toggle__icon--dark">🌙</span>
+                </button>
+
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero__background">
+                <div class="hero__shape hero__shape--1"></div>
+                <div class="hero__shape hero__shape--2"></div>
+                <div class="hero__shape hero__shape--3"></div>
+            </div>
+
+            <div class="hero__container">
+                <div class="hero__content">
+                    <p class="hero__greeting">Hola, soy</p>
+                    <h1 class="hero__title">Jose Armando<br>Mancilla Romero</h1>
+                    <p class="hero__subtitle">Actuarial Scientist</p>
+                    <p class="hero__description">
+                        Profesional en finanzas con experiencia en evaluación de riesgo crediticio y desarrollo de modelos analíticos automatizados. Apasionado por aplicar tecnología y ciencia de datos para optimizar la gestión de riesgos.
+                    </p>
+
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <span class="stat__number" id="years-experience">0</span>
+                            <span class="stat__label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" id="projects-count">0</span>
+                            <span class="stat__label">Proyectos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" id="clients-count">0</span>
+                            <span class="stat__label">Análisis Crediticios</span>
+                        </div>
+                    </div>
+
+                    <div class="hero__cta">
+                        <a href="#contacto" class="btn btn--primary">
+                            <span class="btn__text">Contáctame</span>
+                        </a>
+                        <a href="#experiencia" class="btn btn--secondary">
+                            <span class="btn__text">Ver Experiencia</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="hero__image-container">
+                        <div class="hero__image-placeholder">📊</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="scroll-indicator__mouse">
+                    <div class="scroll-indicator__wheel"></div>
+                </div>
+                <span class="scroll-indicator__text">Scroll</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="sobre-mi">
+            <div class="container">
+                <header class="section__header">
+                    <span class="section__tag">Sobre Mí</span>
+                    <h2 class="section__title">Conoce mi perfil profesional</h2>
+                </header>
+
+                <div class="about__content">
+                    <div class="about__text">
+                        <p class="about__intro">
+                            Soy un profesional en finanzas con experiencia en evaluación de riesgo crediticio y desarrollo de modelos analíticos automatizados. Me apasiona aplicar tecnología y ciencia de datos para optimizar la gestión de riesgos.
+                        </p>
+
+                        <div class="about__details" id="about-details">
+                            <p>
+                                Cuento con habilidades en análisis utilizando facturación CFDI, automatización basada en Python y evaluación de cumplimiento fiscal. Mi enfoque combina el rigor técnico actuarial con soluciones tecnológicas innovadoras.
+                            </p>
+                            <p>
+                                He participado activamente en comités de crédito, aportando insights técnicos y de negocio que han permitido tomar decisiones más informadas sobre el otorgamiento de créditos.
+                            </p>
+                        </div>
+
+                        <button class="btn-expand" id="btn-about-toggle" aria-expanded="false" aria-controls="about-details">
+                            <span class="btn-expand__text">Ver más</span>
+                            <span class="btn-expand__icon">▼</span>
+                        </button>
+                    </div>
+
+                    <aside class="info-card">
+                        <h3 class="info-card__title">Información Personal</h3>
+                        <ul class="info-card__list">
+                            <li><strong>Nombre:</strong> Jose Armando Mancilla Romero</li>
+                            <li><strong>Profesión:</strong> Actuarial Scientist</li>
+                            <li><strong>Ubicación:</strong> Ciudad de México</li>
+                            <li><strong>Email:</strong> mancilla491@gmail.com</li>
+                            <li><strong>Teléfono:</strong> +52 1 55-5107-8915</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills" id="habilidades">
+            <div class="container">
+                <header class="section__header">
+                    <span class="section__tag">Habilidades</span>
+                    <h2 class="section__title">Mi conjunto de competencias</h2>
+                </header>
+
+                <div class="skills__tabs" role="tablist">
+                    <button class="skills__tab active" data-tab="tech" role="tab" aria-selected="true">Técnicas</button>
+                    <button class="skills__tab" data-tab="analytical" role="tab" aria-selected="false">Analíticas</button>
+                    <button class="skills__tab" data-tab="soft" role="tab" aria-selected="false">Blandas</button>
+                </div>
+
+                <div class="skills__panel active" id="panel-tech" role="tabpanel"></div>
+                <div class="skills__panel" id="panel-analytical" role="tabpanel"></div>
+                <div class="skills__panel" id="panel-soft" role="tabpanel"></div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Projects) -->
+        <section class="section projects" id="experiencia">
+            <div class="container">
+                <header class="section__header">
+                    <span class="section__tag">Experiencia</span>
+                    <h2 class="section__title">Trayectoria profesional</h2>
+                </header>
+
+                <div class="projects__filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="creze">Creze</button>
+                    <button class="filter-btn" data-filter="quantum">Quantum FL</button>
+                </div>
+
+                <div class="projects__grid" id="projects-grid"></div>
+
+                <div class="projects__badge">
+                    Mostrando <span id="filtered-count">0</span> logros profesionales
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section (Certifications) -->
+        <section class="section certifications" id="certificaciones">
+            <div class="container">
+                <header class="section__header">
+                    <span class="section__tag">Educación</span>
+                    <h2 class="section__title">Formación académica</h2>
+                </header>
+
+                <div class="certifications__grid" id="certifications-grid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contacto">
+            <div class="container">
+                <header class="section__header">
+                    <span class="section__tag">Contacto</span>
+                    <h2 class="section__title">¿Trabajamos juntos?</h2>
+                </header>
+
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h3>Hablemos de tu proyecto</h3>
+                        <p>
+                            ¿Necesitas análisis de riesgo crediticio, automatización de procesos financieros o consultoría actuarial? Estoy disponible para nuevas oportunidades.
+                        </p>
+
+                        <div class="contact__methods">
+                            <a href="mailto:mancilla491@gmail.com" class="contact__method">
+                                <span class="contact__method-icon">📧</span>
+                                <span>mancilla491@gmail.com</span>
+                            </a>
+                            <a href="tel:+5215551078915" class="contact__method">
+                                <span class="contact__method-icon">📱</span>
+                                <span>+52 1 55-5107-8915</span>
+                            </a>
+                            <div class="contact__method">
+                                <span class="contact__method-icon">📍</span>
+                                <span>Ciudad de México</span>
+                            </div>
+                        </div>
+
+                        <div class="contact__social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                            <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                        </div>
+                    </div>
+
+                    <form class="contact__form" id="contact-form" novalidate>
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nombre</label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="Tu nombre" required>
+                            <span class="form__error" id="name-error"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email</label>
+                            <input type="email" id="email" name="email" class="form__input" placeholder="tu@email.com" required>
+                            <span class="form__error" id="email-error"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="subject" class="form__label">Asunto</label>
+                            <select id="subject" name="subject" class="form__input form__select" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="job">Oportunidad laboral</option>
+                                <option value="consulting">Consultoría</option>
+                                <option value="project">Proyecto</option>
+                                <option value="other">Otro</option>
+                            </select>
+                            <span class="form__error" id="subject-error"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" placeholder="Cuéntame sobre tu proyecto o propuesta..." required></textarea>
+                            <span class="form__error" id="message-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+                            <span class="btn__text">Enviar Mensaje</span>
+                            <span class="btn__loader"></span>
+                        </button>
+
+                        <div class="form__status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">© <span id="current-year">2024</span> Jose Armando Mancilla Romero</p>
+                <p class="footer__tagline">Actuarial Scientist | Credit Risk Analyst</p>
+            </div>
+
+            <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">↑</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
